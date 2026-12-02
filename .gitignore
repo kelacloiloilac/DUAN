@@ -6,5 +6,4 @@ plant_disease_project/data/
 __pycache__/
 *.py[cod]
 
-
-.venv/
+.venv/**
