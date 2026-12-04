@@ -1,0 +1,42 @@
+{
+  "dataset_dir": "C:\\Users\\kelac\\Downloads\\HOCTAP\\deeplearning\\deeplearning cuoiky\\DUAN\\PlantVillage-Dataset-master\\PlantVillage-Dataset-master\\raw\\color",
+  "num_classes": 38,
+  "total_clean_images": 54284,
+  "removed_corrupted": 0,
+  "removed_duplicates_md5": 21,
+  "splits": {
+    "train": 37998,
+    "val": 8143,
+    "test": 8143
+  },
+  "random_seed": 42,
+  "target_size": [
+    224,
+    224
+  ],
+  "color_space": "RGB",
+  "interpolation": "LANCZOS",
+  "normalization": {
+    "imagenet_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "imagenet_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "plantvillage_train_mean": [
+      0.4708,
+      0.4947,
+      0.4211
+    ],
+    "plantvillage_train_std": [
+      0.1971,
+      0.172,
+      0.2144
+    ]
+  },
+  "batch_size": 32
+}
